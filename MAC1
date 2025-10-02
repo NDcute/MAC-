@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAC – Materials Academic Club</title>
+  <meta name="description" content="Trang giới thiệu MAC – Materials Academic Club."/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      /* PALETTE: xanh lá + vàng ấm */
+      --primary:#2e7d32;      /* green 700 */
+      --primary-600:#388e3c;  /* hover */
+      --accent:#f4c542;       /* warm yellow */
+      --ink:#0f172a;
+      --muted:#667085;
+      --bg:#f7f9f5;
+      --card:#ffffff;
+      --shadow:0 10px 30px rgba(16, 24, 40, .08);
+      --radius:14px;
+      --maxw:1140px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;background:linear-gradient(180deg,var(--bg),#fff);
+      color:var(--ink);font-family:"Inter","Montserrat",system-ui,Segoe UI,Roboto,Arial;
+      -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;line-height:1.6;
+    }
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:28px}
+    a{color:inherit}
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+    .brand{display:flex;gap:12px;align-items:center;text-decoration:none}
+    .brand img{width:56px;height:56px;border-radius:50%;object-fit:contain;box-shadow:var(--shadow)}
+    .brand .title{font-weight:800;letter-spacing:.2px}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{font-weight:600;color:var(--muted);text-decoration:none}
+    nav a:hover{color:var(--primary)}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--primary);color:#fff;text-decoration:none;font-weight:700}
+    .btn:hover{background:var(--primary-600)}
+    .btn-outline{background:transparent;border:1px solid rgba(46,125,50,.25);color:var(--primary)}
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;align-items:center;padding:36px 0}
+    .hero h1{margin:0 0 10px;font-size:36px;line-height:1.12}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .badge{display:inline-flex;gap:8px;align-items:center;background:rgba(46,125,50,.07);border:1px solid rgba(46,125,50,.15);color:var(--primary);padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px}
+    .hero-card{background:linear-gradient(180deg,#fff, #fbfdf8);border:1px solid #eef3ea;padding:18px;border-radius:16px;box-shadow:var(--shadow)}
+    /* Grid images */
+    .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{
+      border-radius:14px;overflow:hidden;background:var(--card);
+      box-shadow:var(--shadow);transition:transform .25s ease, box-shadow .25s ease;
+    }
+    .card:hover{transform:translateY(-4px); box-shadow:0 14px 36px rgba(16,24,40,.12)}
+    .thumb{width:100%;height:220px;object-fit:cover;display:block}
+    .cap{padding:10px 12px;border-top:1px solid #eef3ea;display:flex;justify-content:space-between;align-items:center}
+    .cap b{font-size:15px}
+    .cap .go{font-size:13px;color:var(--primary);font-weight:700}
+    /* Section blocks */
+    section{scroll-margin-top:90px}
+    .section{margin-top:34px;padding:18px;border-radius:14px;background:#fff;border:1px solid #eef3ea;box-shadow:var(--shadow)}
+    .section h2{margin:0 0 8px}
+    /* Footer */
+    footer{padding:28px 0;margin-top:36px;border-top:1px solid #eef3ea}
+    .small{font-size:13px;color:var(--muted)}
+    /* Responsive */
+    @media (max-width:1020px){.grid4{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;gap:18px}}
+    @media (max-width:560px){
+      nav{display:none}
+      .thumb{height:190px}
+      .hero h1{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- HEADER -->
+    <header>
+      <a class="brand" href="#">
+        <img src="assets/mac-logo.png" alt="Logo MAC">
+        <div>
+          <div class="title">MAC</div>
+          <div class="small" style="margin-top:-2px">Materials Academic Club</div>
+        </div>
+      </a>
+      <nav>
+        <a href="#cacban">Các ban</a>
+        <a href="#gioithieu">Giới thiệu</a>
+        <a class="btn btn-outline" href="#lienhe">Liên hệ</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <span class="badge">💚 MAC – Together we grow</span>
+        <h1>Cộng đồng học thuật Vật liệu <span style="background:linear-gradient(90deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent">năng động & sáng tạo</span></h1>
+        <p class="lead">MAC kết nối sinh viên yêu thích khoa học – kỹ thuật vật liệu thông qua seminar, workshop, dự án nghiên cứu ứng dụng và các hoạt động cộng đồng.</p>
+        <div style="display:flex;gap:10px;align-items:center">
+          <a class="btn" href="#cacban">Khám phá các ban</a>
+          <a class="btn btn-outline" href="#gioithieu">Tìm hiểu thêm</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Thông tin nhanh">
+        <b>Vì sao tham gia MAC?</b>
+        <ul class="small" style="margin:8px 0 0 18px">
+          <li>Học thuật vững – kỹ năng thật – dự án có mentor</li>
+          <li>Mạng lưới doanh nghiệp & phòng lab</li>
+          <li>Cơ hội leadership trong CLB</li>
+        </ul>
+        <div style="margin-top:12px;padding:10px;border-radius:10px;background:rgba(244,197,66,.18);border:1px dashed rgba(244,197,66,.6)">
+          <b style="color:var(--primary)">Màu sắc thương hiệu</b>: xanh lá <span style="color:var(--primary)">#2e7d32</span> & vàng ấm <span style="color:#b58900">#f4c542</span>.
+        </div>
+      </aside>
+    </section>
+
+    <!-- FOUR BOARDS -->
+    <section id="cacban" class="section" aria-label="Các Ban của CLB">
+      <h2>✨ Các Ban trong CLB</h2>
+      <p class="small" style="margin:6px 0 14px">Bấm vào mỗi hình để nhảy tới phần giới thiệu chi tiết.</p>
+
+      <div class="grid4">
+        <a class="card" href="#haucan">
+          <img class="thumb" src="assets/haucan.jpg" alt="Ban Hậu cần">
+          <div class="cap"><b>Ban Hậu cần</b><span class="go">Tìm hiểu →</span></div>
+        </a>
+
+        <a class="card" href="#chuyenmon">
+          <img class="thumb" src="assets/chuyenmon.jpg" alt="Ban Chuyên môn">
+          <div class="cap"><b>Ban Chuyên môn</b><span class="go">Tìm hiểu →</span></div>
+        </a>
+
+        <a class="card" href="#doingoai">
+          <img class="thumb" src="assets/doingoai.jpg" alt="Ban Đối ngoại">
+          <div class="cap"><b>Ban Đối ngoại</b><span class="go">Tìm hiểu →</span></div>
+        </a>
+
+        <a class="card" href="#truyenthong">
+          <img class="thumb" src="assets/truyenthong.jpg" alt="Ban Truyền thông">
+          <div class="cap"><b>Ban Truyền thông</b><span class="go">Tìm hiểu →</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- DETAIL SECTIONS -->
+    <section id="haucan" class="section">
+      <h2>Ban Hậu cần</h2>
+      <p>Phụ trách hậu cần – logistic cho tất cả sự kiện: địa điểm, CSVC, vật tư, check-in, an toàn. Kỹ năng rèn luyện: lập kế hoạch, quản trị rủi ro, làm việc với nhà cung cấp.</p>
+      <ul class="small">
+        <li><b>Vai trò</b>: chuẩn bị & vận hành sự kiện, quản lý kho vật tư.</li>
+        <li><b>Tuyển</b>: thành viên có tinh thần trách nhiệm, cẩn thận, chịu khó di chuyển.</li>
+      </ul>
+    </section>
+
+    <section id="chuyenmon" class="section">
+      <h2>Ban Chuyên môn</h2>
+      <p>Tổ chức seminar, workshop, đọc paper, và dự án nghiên cứu nhỏ về vật liệu. Kết nối giảng viên – phòng lab – doanh nghiệp cho chủ đề thực tế.</p>
+      <ul class="small">
+        <li><b>Hoạt động</b>: CLB Reading, workshop mô phỏng/thiết kế/thí nghiệm.</li>
+        <li><b>Yêu cầu</b>: đam mê học thuật, sẵn sàng chia sẻ và hướng dẫn.</li>
+      </ul>
+    </section>
+
+    <section id="doingoai" class="section">
+      <h2>Ban Đối ngoại</h2>
+      <p>Xây dựng quan hệ hợp tác với CLB bạn, doanh nghiệp, đơn vị tài trợ; tổ chức chương trình giao lưu – tuyển thành viên – học bổng.</p>
+      <ul class="small">
+        <li><b>Kỹ năng</b>: giao tiếp, thương thuyết, viết đề xuất – email – tài trợ.</li>
+        <li><b>Kết quả</b>: mở rộng mạng lưới, cơ hội thực tập & mentor.</li>
+      </ul>
+    </section>
+
+    <section id="truyenthong" class="section">
+      <h2>Ban Truyền thông</h2>
+      <p>Quản lý hình ảnh thương hiệu, thiết kế ấn phẩm, chụp ảnh – quay dựng, vận hành fanpage/website, kế hoạch truyền thông cho sự kiện.</p>
+      <ul class="small">
+        <li><b>Công cụ</b>: Canva/PS/AI, Premiere/CapCut, quản trị mạng xã hội.</li>
+        <li><b>Yêu cầu</b>: sáng tạo, đúng deadline, phối hợp tốt với các ban.</li>
+      </ul>
+    </section>
+
+    <!-- ABOUT + CONTACT -->
+    <section id="gioithieu" class="section">
+      <h2>Về MAC</h2>
+      <p>MAC hướng đến cộng đồng học thuật giàu kết nối, tạo môi trường rèn luyện toàn diện: kiến thức – kỹ năng – thái độ. Mọi thành viên đều có cơ hội dẫn dắt một phần việc thực tế.</p>
+    </section>
+
+    <section id="lienhe" class="section">
+      <h2>Liên hệ</h2>
+      <p class="small">Email: <b>mac.club@example.com</b> • Facebook: <a href="#" style="color:var(--primary);font-weight:700">fb.com/macclub</a></p>
+      <form onsubmit="return sendMsg(event)" style="display:grid;grid-template-columns:1fr 280px;gap:12px">
+        <div>
+          <input id="name" placeholder="Họ & tên" required style="width:100%;padding:12px;border-radius:10px;border:1px solid #e7efe3">
+          <input id="email" type="email" placeholder="Email" required style="width:100%;padding:12px;border-radius:10px;border:1px solid #e7efe3;margin-top:8px">
+          <input id="subject" placeholder="Tiêu đề" style="width:100%;padding:12px;border-radius:10px;border:1px solid #e7efe3;margin-top:8px">
+        </div>
+        <div>
+          <textarea id="message" placeholder="Nội dung" style="width:100%;min-height:120px;padding:12px;border-radius:10px;border:1px solid #e7efe3"></textarea>
+          <button class="btn" type="submit" style="width:100%;margin-top:8px">Gửi</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>
+          <b>MAC – Materials Academic Club</b>
+          <div class="small">© <span id="year"></span> All rights reserved.</div>
+        </div>
+        <div class="small">Màu chủ đạo: xanh lá & vàng ấm</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function sendMsg(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value || 'bạn';
+      alert(`Cám ơn ${name}! Yêu cầu đã được ghi nhận.`);
+      e.target.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
